@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Admin - Cadastrar Produto 3D</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚙️ Painel Administrativo</h1>
+        <nav>
+            <a href="index.html">Ver Vitrine Pública</a>
+            <button id="btn-logout" class="btn-sair">Sair</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="form-box">
+            <h2>Cadastrar Novo Produto 3D</h2>
+            <form id="form-produto" enctype="multipart/form-data">
+                <div class="campo">
+                    <label for="categoria">Categoria do Produto:</label>
+                    <!-- O datalist permite escolher uma categoria existente ou digitar uma nova -->
+                    <input type="text" id="categoria" name="categoria" list="sugestoes-categorias" placeholder="Ex: Brinquedos, Porta-retrato, Suporte..." required>
+                    <datalist id="sugestoes-categorias">
+                        <option value="Brinquedos">
+                        <option value="Porta-retrato">
+                        <option value="Suporte para Celular">
+                        <option value="Decoração">
+                        <option value="Utilidades">
+                    </datalist>
+                </div>
+
+                <div class="campo">
+                    <label for="descricao">Descrição do Produto:</label>
+                    <textarea id="descricao" name="descricao" rows="3" placeholder="Detalhes do material (PLA, PETG), tamanho, cor..." required></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="valor">Valor (R$):</label>
+                    <input type="number" id="valor" name="valor" step="0.01" min="0.01" placeholder="Ex: 35.00" required>
+                </div>
+
+                <div class="campo">
+                    <label for="foto">Foto do Produto:</label>
+                    <input type="file" id="foto" name="foto" accept="image/png, image/jpeg, image/webp" required>
+                </div>
+
+                <button type="submit" class="btn-primario">Salvar Produto</button>
+            </form>
+            <div id="msg-cadastro" class="mensagem"></div>
+        </div>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
