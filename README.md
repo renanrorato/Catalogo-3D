@@ -7,11 +7,6 @@ Catálogo Web para exibição de produtos 3D
 * **Banco de Dados:** MySQL
 * **Ambiente Local:** XAMPP (Apache + MySQL + phpMyAdmin)
 
-
----
-
-## Passo a Passo para Instalação Local (XAMPP)
-
 Siga este guia simples para rodar o projeto no seu computador:
 
 ### Passo 1: Instalar e Iniciar o XAMPP
